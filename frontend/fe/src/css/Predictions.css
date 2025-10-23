@@ -1,0 +1,69 @@
+:root {
+  --bg: #d7ebf5;
+  --bg-grey: #dee6ee;
+  --card-bg: #ffffff;
+  --border: #e9eef5;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #0000e6;
+  --primary-600: #1747e4;
+  --primary-500: #4a4ae0;
+  --primary-200: #b7e2f7;
+  --secondary: #168cc8;
+  --danger: #dc2626;
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --success: #047857;
+  --success-bg: #ecfdf5;
+  --success-border: #a7f3d0;
+  --info: #1d4ed8;
+  --ring: #eef2ff;
+  --badge-bg: #eef2ff;
+  --badge-text: #4338ca;
+}
+
+.content {
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  padding:24px 28px;
+  gap:16px;
+}
+
+.content .page-title {
+  font-weight:800;
+  font-size:18px;
+}
+
+
+.pred-chart-section {
+  width: 70vw;
+}
+
+.pred-btn {
+  width: 95px;
+  height: 38px;
+  border-radius:10px;
+  border:1px solid var(--line);
+  background:#fff;
+  padding: 0px 20px;
+  font-size: 13px;
+  cursor:pointer
+}
+
+
+.pred-btn.primary {
+  background-color: var(--primary);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  font-size: 13px;
+  align-self: flex-end;
+}
+
+.pred-btn.primary:hover {
+  background-color: #0056b3;
+}
+
+/* toast */
+.toast{position:fixed;bottom:18px;right:18px;background:#111;color:#fff;padding:10px 14px;border-radius:10px;box-shadow:var(--shadow);opacity:.96}

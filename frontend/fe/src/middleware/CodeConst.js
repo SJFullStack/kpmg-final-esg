@@ -1,0 +1,4 @@
+const COMPANY_TIER = "COMPANY_TIER";
+const INDUSTRY = "INDUSTRY";
+const METRIC = "METRIC";
+const STATUS = "STATUS";

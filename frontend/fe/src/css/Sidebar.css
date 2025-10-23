@@ -1,0 +1,67 @@
+:root {
+  --bg: #d7ebf5;
+  --bg-grey: #dee6ee;
+  --card-bg: #ffffff;
+  --border: #e9eef5;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #0000e6;
+  --primary-600: #1747e4;
+  --primary-500: #4a4ae0;
+  --primary-200: #b7e2f7;
+  --secondary: #168cc8;
+  --danger: #dc2626;
+  --danger-bg: #fef2f2;
+  --danger-border: #fecaca;
+  --success: #047857;
+  --success-bg: #ecfdf5;
+  --success-border: #a7f3d0;
+  --info: #1d4ed8;
+  --ring: #eef2ff;
+  --badge-bg: #eef2ff;
+  --badge-text: #4338ca;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: var(--bg);
+  padding: 20px 20px;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.menu-title {
+  font-size: 14px;
+  color: #828788;
+  padding: 10px 30px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li a {
+  display: block;
+  padding: 12px 30px;
+  text-decoration: none;
+  color: #555;
+  font-size: 16px;
+  border-radius: 0.5rem;
+}
+
+.sidebar li a:hover {
+  background-color: var(--primary-200);
+}
+
+.sidebar li.active a {
+  background-color: var(--primary-200); /* Light blue for active item */
+  color: var(--secondary); /* Blue text for active item */
+  font-weight: bold;
+}
+
+/* toast */
+.toast{position:fixed;bottom:18px;right:18px;background:#111;color:#fff;padding:10px 14px;border-radius:10px;box-shadow:var(--shadow);opacity:.96}
